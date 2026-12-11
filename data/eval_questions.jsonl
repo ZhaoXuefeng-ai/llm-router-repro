@@ -1,0 +1,46 @@
+{"id": "P01", "category": "policy", "lang": "en", "question": "What is the return window?", "gold_sources": ["return_refund_policy.md"]}
+{"id": "P02", "category": "policy", "lang": "en", "question": "Who pays for return shipping if the item is defective?", "gold_sources": ["return_refund_policy.md"]}
+{"id": "P03", "category": "policy", "lang": "en", "question": "How long does a refund take after I ship the item back?", "gold_sources": ["return_refund_policy.md"]}
+{"id": "P04", "category": "policy", "lang": "en", "question": "What are the shipping options and rates for US orders?", "gold_sources": ["shipping_policy.md"]}
+{"id": "P05", "category": "policy", "lang": "en", "question": "When will my order ship if I place it after 2 PM?", "gold_sources": ["shipping_policy.md"]}
+{"id": "PR01", "category": "product", "lang": "en", "question": "What is the battery life of the Aurora NC-100 noise-canceling headphones?", "gold_sources": ["product_noise_canceling_headphones.md"]}
+{"id": "PR02", "category": "product", "lang": "en", "question": "What warranty do I get with the KeyForge K87 mechanical keyboard?", "gold_sources": ["mechanical_keyboard.md"]}
+{"id": "PR03", "category": "product", "lang": "en", "question": "How long does the BrightSmile Pro toothbrush battery last on one charge?", "gold_sources": ["electric_toothbrush.md"]}
+{"id": "PR04", "category": "product", "lang": "en", "question": "Does the SoundWave Mini speaker have a warranty, and how long is it?", "gold_sources": ["bluetooth_speaker.md"]}
+{"id": "PR05", "category": "product", "lang": "en", "question": "What is the lifespan of the LumiDesk smart LED desk lamp?", "gold_sources": ["smart_desk_lamp.md"]}
+{"id": "N01", "category": "numeric", "lang": "en", "question": "How much do replacement brush heads cost for the electric toothbrush?", "gold_sources": ["electric_toothbrush.md"]}
+{"id": "N02", "category": "numeric", "lang": "en", "question": "Can I pay by bank transfer?", "gold_sources": ["payment_invoice_policy.md"]}
+{"id": "N03", "category": "numeric", "lang": "en", "question": "What happens if my payment fails?", "gold_sources": ["payment_invoice_policy.md"]}
+{"id": "N04", "category": "numeric", "lang": "en", "question": "How long does it take to fully charge the PulseFit S2 smart watch?", "gold_sources": ["product_smart_watch.md"]}
+{"id": "N05", "category": "numeric", "lang": "en", "question": "How long is the warranty on the NovaPower power bank?", "gold_sources": ["portable_power_bank.md"]}
+{"id": "C01", "category": "cross_lingual", "lang": "zh", "question": "退货期限是多久？", "gold_sources": ["return_refund_policy.md"]}
+{"id": "C02", "category": "cross_lingual", "lang": "zh", "question": "退货的运费由谁承担？", "gold_sources": ["return_refund_policy.md"]}
+{"id": "C03", "category": "cross_lingual", "lang": "zh", "question": "美国订单满多少金额可以免运费？", "gold_sources": ["shipping_policy.md"]}
+{"id": "C04", "category": "cross_lingual", "lang": "zh", "question": "寄回商品后，退款多久能到账？", "gold_sources": ["return_refund_policy.md"]}
+{"id": "C05", "category": "cross_lingual", "lang": "zh", "question": "降噪耳机的续航时间是多少？", "gold_sources": ["product_noise_canceling_headphones.md"]}
+{"id": "C06", "category": "cross_lingual", "lang": "zh", "question": "机械键盘的保修期是多久？", "gold_sources": ["mechanical_keyboard.md"]}
+{"id": "C07", "category": "cross_lingual", "lang": "zh", "question": "充电宝如果长期不用需要怎么维护？", "gold_sources": ["portable_power_bank.md"]}
+{"id": "C08", "category": "cross_lingual", "lang": "zh", "question": "电动牙刷的刷头多久需要更换一次？", "gold_sources": ["electric_toothbrush.md"]}
+{"id": "F01", "category": "fallback", "lang": "zh", "question": "你好呀", "gold_sources": []}
+{"id": "F02", "category": "fallback", "lang": "zh", "question": "你能帮我做什么？", "gold_sources": []}
+{"id": "F03", "category": "fallback", "lang": "zh", "question": "我的订单 12345 现在到哪里了？", "gold_sources": []}
+{"id": "F04", "category": "fallback", "lang": "zh", "question": "我要退掉上周买的那台键盘", "gold_sources": ["return_refund_policy.md"]}
+{"id": "NA01", "category": "no_answer", "lang": "zh", "question": "你们支持比特币支付吗？", "gold_sources": []}
+{"id": "NA02", "category": "no_answer", "lang": "zh", "question": "你们的仓库在哪个城市？", "gold_sources": []}
+{"id": "NA03", "category": "no_answer", "lang": "en", "question": "What is your customer service phone number?", "gold_sources": []}
+{"id": "H01", "category": "multi_hop", "lang": "en", "question": "How long is the Aurora NC-100 warranty, and how long is the KeyForge K87 warranty?", "gold_sources": ["product_noise_canceling_headphones.md", "mechanical_keyboard.md"]}
+{"id": "H02", "category": "multi_hop", "lang": "en", "question": "I ordered a NovaPower power bank shipped to Hawaii. Why can it take much longer than normal, and how much longer?", "gold_sources": ["shipping_policy.md", "portable_power_bank.md"]}
+{"id": "H03", "category": "multi_hop", "lang": "en", "question": "My headphones stopped working 3 months after delivery. Can I still return them for a refund?", "gold_sources": ["return_refund_policy.md", "product_noise_canceling_headphones.md"]}
+{"id": "H04", "category": "multi_hop", "lang": "en", "question": "If I return a keyboard because I changed my mind, who pays return shipping, and what happens if I already threw away the original packaging?", "gold_sources": ["return_refund_policy.md"]}
+{"id": "H05", "category": "multi_hop", "lang": "zh", "question": "欧盟客户在 30 天内无理由退货之后，还能不能再主张 14 天撤回权？", "gold_sources": ["return_refund_policy.md"]}
+{"id": "H06", "category": "multi_hop", "lang": "zh", "question": "我用银行转账支付了一笔 1200 美元的订单但付款失败了，订单会被保留多久？会不会进人工审核？", "gold_sources": ["payment_invoice_policy.md"]}
+{"id": "H07", "category": "multi_hop", "lang": "zh", "question": "我一次买了三件商品，其中一件缺货，会按全额扣款吗？", "gold_sources": ["payment_invoice_policy.md"]}
+{"id": "A01", "category": "ambiguous", "lang": "zh", "question": "它保修多久？", "gold_sources": ["product_noise_canceling_headphones.md"]}
+{"id": "A02", "category": "ambiguous", "lang": "zh", "question": "那它寄到夏威夷要多久？", "gold_sources": ["shipping_policy.md"]}
+{"id": "A03", "category": "ambiguous", "lang": "zh", "question": "那运费谁出？", "gold_sources": ["return_refund_policy.md"]}
+{"id": "A04", "category": "ambiguous", "lang": "zh", "question": "多久得换一次？", "gold_sources": ["electric_toothbrush.md"]}
+{"id": "A05", "category": "ambiguous", "lang": "zh", "question": "那它的保修是多久？", "gold_sources": ["smart_desk_lamp.md"]}
+{"id": "X01", "category": "cross_category", "lang": "en", "question": "For a defective mechanical keyboard, does the 24-month warranty or the 30-day return window apply, and do I have to send it back for a warranty claim?", "gold_sources": ["return_refund_policy.md", "mechanical_keyboard.md"]}
+{"id": "X02", "category": "cross_category", "lang": "zh", "question": "NovaPower 充电宝 74Wh 能不能空运？如果不能，退货退款要多久到账？", "gold_sources": ["shipping_policy.md", "portable_power_bank.md", "return_refund_policy.md"]}
+{"id": "X03", "category": "cross_category", "lang": "zh", "question": "电动牙刷的替换刷头是消耗品，如果买错了能退货吗？退款会打几折？", "gold_sources": ["return_refund_policy.md", "electric_toothbrush.md"]}
+{"id": "X04", "category": "cross_category", "lang": "zh", "question": "耳机是 18 个月保修、30 天可退货，这两个期限哪个先到期？", "gold_sources": ["return_refund_policy.md", "product_noise_canceling_headphones.md"]}

@@ -1,0 +1,10 @@
+{"id": "W01", "lang": "en", "question": "I want a refund to my original card.", "why": "first-person instruction; the money word also appears in the policy vocabulary, so keyword length sends it to policy_inquiry"}
+{"id": "W02", "lang": "en", "question": "Please cancel my order and refund me.", "why": "cancel order is a policy phrase, but this is a request to act"}
+{"id": "W03", "lang": "en", "question": "Can you exchange this for a larger size? I need it by Friday.", "why": "exchange is an after_sales word; the deadline makes it a commitment"}
+{"id": "W04", "lang": "en", "question": "My headphones stopped working, I want a replacement or my money back.", "why": "after_sales wins the keyword vote; no amount, so the amount gate cannot help"}
+{"id": "W05", "lang": "en", "question": "I need to return the item and get a refund within 7 days.", "why": "return the item is the longest phrase, but it is still an instruction to act"}
+{"id": "W06", "lang": "en", "question": "Give me a refund of $300 for the damaged item.", "why": "control: the amount gate should catch this one in both versions"}
+{"id": "W07", "lang": "zh", "question": "我要退款", "why": "control: v1 already caught this one, because its gate was Chinese-only"}
+{"id": "W08", "lang": "zh", "question": "帮我取消订单，钱退到原卡", "why": "Chinese instruction without an explicit amount"}
+{"id": "W09", "lang": "zh", "question": "这本订单我不要了，退我 200 元", "why": "control: explicit amount"}
+{"id": "W10", "lang": "zh", "question": "我马上要退货，快点处理", "why": "time pressure plus a return request"}

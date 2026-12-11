@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 440" width="780" height="440" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="780" height="440" fill="#0f1419"/>
+<text x="68" y="28" fill="#e6e6e6" font-size="16" font-weight="bold">Tiered LLM routing: cost vs quality</text>
+<text x="68" y="46" fill="#8b98a5" font-size="11">x = CNY per 1,000 requests | y = ratio | 46 questions, 29 with a judgeable intent | L2 unit cost from a per-request ledger</text>
+<line x1="68" y1="382.0" x2="738" y2="382.0" stroke="#2a3441"/>
+<text x="60" y="386.0" fill="#8b98a5" font-size="11" text-anchor="end">0%</text>
+<line x1="68" y1="300.5" x2="738" y2="300.5" stroke="#2a3441"/>
+<text x="60" y="304.5" fill="#8b98a5" font-size="11" text-anchor="end">25%</text>
+<line x1="68" y1="219.0" x2="738" y2="219.0" stroke="#2a3441"/>
+<text x="60" y="223.0" fill="#8b98a5" font-size="11" text-anchor="end">50%</text>
+<line x1="68" y1="137.5" x2="738" y2="137.5" stroke="#2a3441"/>
+<text x="60" y="141.5" fill="#8b98a5" font-size="11" text-anchor="end">75%</text>
+<line x1="68" y1="56.0" x2="738" y2="56.0" stroke="#2a3441"/>
+<text x="60" y="60.0" fill="#8b98a5" font-size="11" text-anchor="end">100%</text>
+<text x="68.0" y="400" fill="#8b98a5" font-size="11" text-anchor="middle">0.68</text>
+<text x="235.5" y="400" fill="#8b98a5" font-size="11" text-anchor="middle">0.92</text>
+<text x="403.0" y="400" fill="#8b98a5" font-size="11" text-anchor="middle">1.17</text>
+<text x="570.5" y="400" fill="#8b98a5" font-size="11" text-anchor="middle">1.41</text>
+<text x="738.0" y="400" fill="#8b98a5" font-size="11" text-anchor="middle">1.65</text>
+<text x="403" y="424" fill="#8b98a5" font-size="11" text-anchor="middle">CNY per 1,000 requests</text>
+<line x1="686.9" y1="56" x2="686.9" y2="382" stroke="#8b98a5" stroke-dasharray="4 4"/>
+<text x="680.9" y="70" fill="#8b98a5" font-size="10" text-anchor="end">baseline: every request on L2 1.58</text>
+<polyline points="119.1,211.9 119.1,211.9 119.1,211.9 119.1,211.9 142.8,219.0 426.7,304.0 450.3,311.1 450.3,311.1 450.3,311.1 450.3,311.1" fill="none" stroke="#4ec9b0" stroke-width="2.2"/>
+<circle cx="119.1" cy="211.9" r="3" fill="#4ec9b0"/>
+<circle cx="119.1" cy="211.9" r="3" fill="#4ec9b0"/>
+<circle cx="119.1" cy="211.9" r="3" fill="#4ec9b0"/>
+<circle cx="119.1" cy="211.9" r="3" fill="#4ec9b0"/>
+<circle cx="142.8" cy="219.0" r="3" fill="#4ec9b0"/>
+<circle cx="426.7" cy="304.0" r="3" fill="#4ec9b0"/>
+<circle cx="450.3" cy="311.1" r="3" fill="#4ec9b0"/>
+<circle cx="450.3" cy="311.1" r="3" fill="#4ec9b0"/>
+<circle cx="450.3" cy="311.1" r="3" fill="#4ec9b0"/>
+<circle cx="450.3" cy="311.1" r="3" fill="#4ec9b0"/>
+<polyline points="119.1,133.6 119.1,133.6 119.1,133.6 119.1,133.6 142.8,137.5 426.7,56.0 450.3,56.0 450.3,56.0 450.3,56.0 450.3,56.0" fill="none" stroke="#e5a05c" stroke-width="2.2" stroke-dasharray="6 4"/>
+<circle cx="119.1" cy="133.6" r="3" fill="#e5a05c"/>
+<circle cx="119.1" cy="133.6" r="3" fill="#e5a05c"/>
+<circle cx="119.1" cy="133.6" r="3" fill="#e5a05c"/>
+<circle cx="119.1" cy="133.6" r="3" fill="#e5a05c"/>
+<circle cx="142.8" cy="137.5" r="3" fill="#e5a05c"/>
+<circle cx="426.7" cy="56.0" r="3" fill="#e5a05c"/>
+<circle cx="450.3" cy="56.0" r="3" fill="#e5a05c"/>
+<circle cx="450.3" cy="56.0" r="3" fill="#e5a05c"/>
+<circle cx="450.3" cy="56.0" r="3" fill="#e5a05c"/>
+<circle cx="450.3" cy="56.0" r="3" fill="#e5a05c"/>
+<circle cx="142.8" cy="219.0" r="6" fill="none" stroke="#e05c5c" stroke-width="2"/>
+<text x="142.8" y="207.0" fill="#e05c5c" font-size="11" text-anchor="middle">shipped tau=0.70</text>
+<line x1="42.1" y1="184.7" x2="54.1" y2="196.7" stroke="#c05c8c" stroke-width="2"/>
+<line x1="42.1" y1="196.7" x2="54.1" y2="184.7" stroke="#c05c8c" stroke-width="2"/>
+<text x="48.1" y="176.7" fill="#c05c8c" font-size="11" text-anchor="middle">policy ablated: 58.7% at 0.65 / route acc 90.9%</text>
+<rect x="80" y="336" width="268" height="48" rx="4" fill="#161d26" stroke="#2a3441"/>
+<line x1="90" y1="348" x2="114" y2="348" stroke="#4ec9b0" stroke-width="2.2"/>
+<text x="120" y="352" fill="#e6e6e6" font-size="11">carry rate (served without the big model)</text>
+<line x1="90" y1="368" x2="114" y2="368" stroke="#e5a05c" stroke-width="2.2" stroke-dasharray="6 4"/>
+<text x="120" y="372" fill="#e6e6e6" font-size="11">intent accuracy of what was carried</text>
+</svg>
