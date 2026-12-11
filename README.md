@@ -27,6 +27,8 @@ Half the traffic is answered without the expensive call, at a cost of
 honest part: dropping the policy gate would save another CNY 0.14/1k while
 sending 6 of 10 refund/cancel/return requests down the read-only path.
 
+![cost-quality curve](reports/cost_quality_curve.png)
+
 `route accuracy`, not intent accuracy, is the number that decides tau. The cheap
 tier's job is to send a request down the right *path*; two intents that share a
 path can be confused for free, and one that picks a different path is the
